@@ -1,24 +1,36 @@
-import * as THREE from "three";
+import { ArcRotateCamera } from "@babylonjs/core/Cameras/arcRotateCamera";
+import { HemisphericLight } from "@babylonjs/core/Lights/hemisphericLight";
+import "@babylonjs/core/Materials/standardMaterial";
+import { Vector3 } from "@babylonjs/core/Maths/math.vector";
+import { CreateBox } from "@babylonjs/core/Meshes/Builders/boxBuilder";
+import { Scene } from "@babylonjs/core/scene";
+import { ImportMeshAsync } from "@babylonjs/core/Loading/sceneLoader";
+ImportMeshAsync(folder_path + file_name, scene, optionalOptions);
 
-const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(
-  75,
-  window.innerWidth / window.innerHeight,
-  0.1,
-  1000,
-);
+const createScene = function () {
+  const scene = new BABYLON.Scene(engine);
 
-const renderer = new THREE.WebGLRenderer();
-renderer.setSize(window.innerWidth, window.innerHeight);
-document.body.appendChild(renderer.domElement);
+  const camera = new BABYLON.ArcRotateCamera(
+    "camera",
+    -Math.PI / 2,
+    Math.PI / 2.5,
+    15,
+    new BABYLON.Vector3(0, 0, 0),
+  );
+  camera.attachControl(canvas, true);
+  const light = new BABYLON.HemisphericLight(
+    "light",
+    new BABYLON.Vector3(1, 1, 0),
+  );
 
-const loader = new THREE.TextureLoader();
-const texture = loader.load("./images/earth_day_4096.jpg");
-texture.colorSpace = THREE.SRGBColorSpace;
+  BABYLON.ImportMeshAsync(
+    "https://assets.babylonjs.com/meshes/both_houses_scene.babylon",
+    scene,
+    {
+      meshNames: "semi_house",
+    },
+  );
 
-function render(time) {
-  time *= 0.001; // convert time to seconds
-
-  renderer.render(scene, camera);
-}
-renderer.setAnimationLoop(render);
+  return scene;
+};
+export default createScene;
