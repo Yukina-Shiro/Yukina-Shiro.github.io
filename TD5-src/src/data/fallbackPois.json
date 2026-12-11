@@ -1,0 +1,11 @@
+[
+  { "id": "local/1", "name": "Place Masséna", "category": "place", "description": "Grande place emblématique du centre de Nice.", "lat": 43.6969, "lon": 7.2709 },
+  { "id": "local/2", "name": "Colline du Château", "category": "viewpoint", "description": "Belvédère avec vue sur la baie des Anges.", "lat": 43.6952, "lon": 7.2810 },
+  { "id": "local/3", "name": "Cours Saleya", "category": "marché", "description": "Marché et terrasses dans le Vieux-Nice.", "lat": 43.6954, "lon": 7.2763 },
+  { "id": "local/4", "name": "Cathédrale Sainte-Réparate", "category": "monument", "description": "Cathédrale baroque du Vieux-Nice.", "lat": 43.6965, "lon": 7.2752 },
+  { "id": "local/5", "name": "Port Lympia", "category": "port", "description": "Port de plaisance de Nice.", "lat": 43.6955, "lon": 7.2858 },
+  { "id": "local/6", "name": "MAMAC", "category": "museum", "description": "Musée d'art moderne et d'art contemporain.", "lat": 43.7019, "lon": 7.2766 },
+  { "id": "local/7", "name": "Musée Matisse", "category": "museum", "description": "Musée dédié à Henri Matisse, quartier de Cimiez.", "lat": 43.7197, "lon": 7.2763 },
+  { "id": "local/8", "name": "Cathédrale orthodoxe russe", "category": "monument", "description": "Cathédrale Saint-Nicolas.", "lat": 43.7062, "lon": 7.2519 },
+  { "id": "local/9", "name": "Hôtel Negresco", "category": "monument", "description": "Palace historique de la Promenade des Anglais.", "lat": 43.6945, "lon": 7.2584 }
+]

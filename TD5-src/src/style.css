@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font-family: system-ui, sans-serif; }
+
+.layout { display: grid; grid-template-columns: 1fr 340px; height: 100dvh; }
+.map { height: 100%; }
+.panel { overflow-y: auto; padding: 1rem; border-left: 1px solid #ddd; background: #fafafa; }
+.panel h1 { font-size: 1.2rem; margin-top: 0; }
+
+.status { padding: 0.5rem 0.75rem; border-radius: 6px; background: #e8f0fe; font-size: 0.9rem; }
+.status[data-level='ok'] { background: #e3f6e8; }
+.status[data-level='warn'] { background: #fff3d6; }
+
+.details { margin: 1rem 0; }
+.details h2 { font-size: 1.05rem; margin: 0 0 0.25rem; }
+.hint { color: #666; font-size: 0.9rem; }
+
+.poi-list { list-style: none; padding: 0; margin: 0; }
+.poi-list button {
+  width: 100%; text-align: left; padding: 0.5rem; margin-bottom: 0.25rem;
+  border: 1px solid #ddd; border-radius: 6px; background: #fff; cursor: pointer;
+}
+.poi-list button:hover { background: #f0f0f0; }
+
+/* Mobile : carte en haut, panneau en bas */
+@media (max-width: 720px) {
+  .layout { grid-template-columns: 1fr; grid-template-rows: 55% 45%; }
+  .panel { border-left: none; border-top: 1px solid #ddd; }
+}

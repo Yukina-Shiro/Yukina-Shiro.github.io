@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explorateur 3D Géolocalisé</title>
+  </head>
+  <body>
+    <main class="layout">
+      <div id="map" class="map" aria-label="Carte interactive"></div>
+
+      <aside class="panel">
+        <h1>Explorateur 3D Géolocalisé</h1>
+        <p id="status" class="status">Initialisation…</p>
+
+        <section id="details" class="details" aria-live="polite">
+          <p class="hint">Sélectionne un point d'intérêt sur la carte ou dans la liste.</p>
+        </section>
+
+        <ul id="poi-list" class="poi-list"></ul>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
